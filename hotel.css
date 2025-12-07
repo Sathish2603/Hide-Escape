@@ -1,0 +1,249 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+}
+
+.h1 {
+    text-align: center;
+    padding: 50px;
+    color: #848482;
+    background-color: #555555/* #3B3C36*/;
+
+}
+
+.s2c h1 {
+    color: #3B3C36;
+}
+
+p {
+    color: #555D50;
+}
+
+.s2 {
+    display: flex;
+    justify-content: end;
+    background-color: #848482;
+}
+
+.s2c {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    width: 450px;
+    padding: 25px;
+}
+
+h1 {
+    text-align: end;
+    padding: 5px;
+}
+.cover div{
+    display: flex;
+    justify-content: center;
+    background-color: #848482;
+}
+.cover img{
+    width: 1100px;
+    height: 450px;
+}
+
+img {
+    width: 200px;
+    margin: 2px;
+    text-align: left;
+}
+
+caption {
+    padding: 20px;
+}
+
+.table {
+    display: flex;
+    flex-direction: column;
+    background-color: #848482;
+}
+
+ul {
+    list-style: none;
+}
+
+.table1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 30px;
+}
+
+.table1 table {
+    width: 800px;
+    border: 1px solid black;
+    border-collapse: collapse;
+
+}
+
+.table1 thead {
+    text-align: center;
+    height: 50px;
+
+
+}
+
+.table1 td {
+    text-align: center;
+    border: 1px solid black;
+    height: 50px;
+
+}
+
+.table1 tr {
+    width: 30px;
+    height: 5px;
+}
+
+.table1 th {
+    border: 1px solid black;
+
+}
+
+.table2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 30px;
+}
+
+.table2 table {
+    width: 800px;
+    border: 1px solid black;
+    border-collapse: collapse;
+
+}
+
+.table2 thead {
+    text-align: center;
+    height: 50px;
+
+
+}
+
+.table2 td {
+    text-align: center;
+    border: 1px solid black;
+    height: 50px;
+
+}
+
+.table2 tr {
+    width: 30px;
+    height: 5px;
+}
+
+.table2 th {
+    border: 1px solid black;
+
+}
+
+
+.table3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 30px;
+}
+
+.table3 table {
+    width: 800px;
+    border: 1px solid black;
+    border-collapse: collapse;
+
+}
+
+.table3 thead {
+    text-align: center;
+    height: 50px;
+
+
+}
+
+.table3 td {
+    text-align: center;
+    border: 1px solid black;
+    height: 50px;
+
+}
+
+.table3 tr {
+    width: 30px;
+    height: 5px;
+}
+
+.table3 th {
+    border: 1px solid black;
+
+}
+
+.footer {
+    background-color: #555555;
+    display: flex;
+    height: 300px;
+    justify-content: space-between;
+}
+
+div a {
+    text-decoration: none;
+}
+
+.join {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    margin: 50px;
+    margin-top: 10px;
+    padding: 50px;
+}
+
+.footer a {
+    color: 242124;
+}
+
+.join a,
+.home a,
+.book a {
+    color: #242124;
+}
+
+.join p {
+    color: #242124;
+}
+
+.join p,
+a {
+    padding: 5px;
+}
+
+.home {
+    display: flex;
+    flex-direction: column;
+    margin: 30px;
+    padding: 50px;
+    justify-content: start;
+
+}
+
+.book {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    margin: 50px;
+    padding: 50px;
+}
